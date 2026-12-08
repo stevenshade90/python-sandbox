@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\steve\\source\\repos\\PythonApplication20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B701504-E67F-4284-955C-4B0B1FD7B35D}|PythonApplication20\\PythonApplication20.pyproj|C:\\Users\\steve\\source\\repos\\PythonApplication20\\PythonApplication20\\PythonApplication20.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0B701504-E67F-4284-955C-4B0B1FD7B35D}|PythonApplication20\\PythonApplication20.pyproj|solutionrelative:PythonApplication20\\PythonApplication20.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PythonApplication20.py",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\PythonApplication20\\PythonApplication20\\PythonApplication20.py",
+              "RelativeDocumentMoniker": "PythonApplication20\\PythonApplication20.py",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\PythonApplication20\\PythonApplication20\\PythonApplication20.py",
+              "RelativeToolTip": "PythonApplication20\\PythonApplication20.py",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-20T02:48:23.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
